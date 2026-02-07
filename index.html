@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Positioning Activity</title>
+    <style>
+        body {
+            height: 1500px; /* to allow scrolling */
+            font-family: Arial, sans-serif;
+        }
+
+        .box {
+            width: 150px;
+            height: 100px;
+            padding: 10px;
+            color: white;
+            margin: 20px;
+        }
+
+        /* Static */
+        .static {
+            position: static;
+            background-color: gray;
+        }
+
+        /* Relative */
+        .relative {
+            position: relative;
+            top: 20px;
+            left: 30px;
+            background-color: blue;
+        }
+
+        /* Absolute */
+        .parent {
+            position: relative;
+            background-color: lightgray;
+            height: 200px;
+        }
+
+        .absolute {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: green;
+        }
+
+        /* Fixed */
+        .fixed {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            background-color: red;
+        }
+
+        /* Sticky */
+        .sticky {
+            position: sticky;
+            top: 0;
+            background-color: purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 class="sticky">Sticky Header</h2>
+
+    <div class="box static">Static Position</div>
+
+    <div class="box relative">Relative Position</div>
+
+    <div class="parent">
+        Parent Box
+        <div class="box absolute">Absolute Position</div>
+    </div>
+
+    <div class="box fixed">Fixed Position</div>
+
+</body>
+</html>
